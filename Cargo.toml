@@ -1,6 +1,6 @@
 [package]
 name = "atlas-020-lira-8"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Virtual Lyra-8 chaotic drone/FM synthesizer"
