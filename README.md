@@ -1,10 +1,16 @@
 # atlas-020-lira-8
 
-Virtual Lyra-8 chaotic drone/FM synthesizer
+**Eight reeds** · Cross-modulate eight oscillators for beating drones.
+
+![Atlas 020 Eight reeds CLAP editor with Spread, Coupling, Drones and Tremolo controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [MikeMorenoDSP/LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Virtual Lyra-8 chaotic drone/FM synthesizer
 
 ## Download (Linux & macOS CLAP)
 
